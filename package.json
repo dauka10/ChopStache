@@ -1,0 +1,12 @@
+{
+  "name": "chopstache",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ChopStache — Build Chaplin's moustache across 8 questions.",
+  "scripts": {
+    "start": "npx serve -l 5173 .",
+    "start:8000": "npx serve -l 8000 ."
+  }
+}
+
+
